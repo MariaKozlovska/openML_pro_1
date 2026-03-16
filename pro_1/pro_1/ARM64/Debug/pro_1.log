@@ -1,0 +1,11 @@
+﻿  pro_1.cpp
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(21,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(33,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(44,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(70,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(84,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(95,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(109,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(126,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(136,13): error C7660: 'task': requires '-openmp:llvm' command line option(s)
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(149,13): error C7660: 'taskwait': requires '-openmp:llvm' command line option(s)

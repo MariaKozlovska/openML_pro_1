@@ -1,0 +1,22 @@
+Matrix multiplication N=200
+Sequential time = 0.192202
+
+Threads = 1
+Time = 0.198573
+Speedup = 0.967915
+Efficiency = 0.967915
+
+Threads = 2
+Time = 0.100805
+Speedup = 1.90667
+Efficiency = 0.953333
+
+Threads = 4
+Time = 0.0610309
+Speedup = 3.14926
+Efficiency = 0.787314
+
+Threads = 8
+Time = 0.083861
+Speedup = 2.29191
+Efficiency = 0.286489

@@ -1,0 +1,3 @@
+﻿  pro_1.cpp
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(132,13): error C7660: 'task': requires '-openmp:llvm' command line option(s)
+C:\Users\Mariia\Desktop\PRO\pro_1\pro_1\pro_1.cpp(145,13): error C7660: 'taskwait': requires '-openmp:llvm' command line option(s)
